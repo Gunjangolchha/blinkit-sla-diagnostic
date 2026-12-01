@@ -1,0 +1,5 @@
+city,cluster,store_name,total_orders,orders_within_sla,late_orders,sla_percentage,,Statistical measure,Value
+Bengaluru,Whitefield,Whitefield ITPL,511,353,158,72.19,,Mean SLA,72.82
+Bengaluru,Whitefield,Whitefield Main,499,337,162,73.1,,Minimum SLA,72.19
+Mumbai,Andheri,Andheri East 2,511,352,159,73.18,,Maximum SLA,73.18
+,,,,,,,,Standard deviation,0.54994

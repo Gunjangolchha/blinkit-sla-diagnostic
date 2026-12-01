@@ -1,0 +1,6 @@
+hour_band,total_orders,orders_within_sla,late_orders,sla_percentage,,Statistical Measure,Value
+Afternoon,1202,993,209,82.61,,Mean,75.47
+Evening,1962,1279,683,65.19,,Median,76.37
+Lunch,1560,1094,466,70.13,,Minimum,65.19
+Morning,1276,1071,205,83.93,,Maximum,83.93
+,,,,,,Standard Deviation,9.251038
